@@ -159,8 +159,12 @@ DROWSY
 
 when signs of drowsiness are detected.
 
+## Model Performance
+
+- Algorithm: Random Forest
+- Feature Extraction: HOG
+- Accuracy: 95.02%
+
 ## Author
 
-Computer Vision Final Project
-
-Semester 6
+Reynaldi
